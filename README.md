@@ -44,11 +44,9 @@
 
 | Project | Description | Tech Stack | Repository |
 | :--- | :--- | :--- | :---: |
-| **[Hospital Management](https://github.com/Aadi2310/HospitalManagement)** | Robust backend REST API service managing hospital workflows, patient records, and medical appointments. | `Java` `Spring Boot` `MySQL` | [🔗 View Code](https://github.com/Aadi2310/HospitalManagement) |
-| **[Science Resource Gap System](https://github.com/Aadi2310/science-resource-gap-system)** | Priority scoring backend system for school resource allocation with JWT auth & Redis/BullMQ jobs. | `TypeScript` `Express.js` `PostgreSQL` `Redis` | [🔗 View Code](https://github.com/Aadi2310/science-resource-gap-system) |
+| **[NIDS — ML-Based Network Intrusion Detection](https://github.com/Ishaan2504/ML-Based-NIDS)** | Machine-learning-based network intrusion detection project. | `Machine Learning` `Python` | [🔗 View Code](https://github.com/Ishaan2504/ML-Based-NIDS) |
 | **[TeamApex GraphHacks](https://github.com/Aadi2310/TeamApex_GraphHacks)** | GraphMind OS dashboard and graph visualization platform with cloud deployment workflows. | `TypeScript` `React` `Node.js` `AWS` | [🔗 View Code](https://github.com/Aadi2310/TeamApex_GraphHacks) |
-| **[Student Management Project](https://github.com/Aadi2310/StudentManagementProject)** | Academic and student record management backend application. | `Java` `Spring Boot` `SQL` | [🔗 View Code](https://github.com/Aadi2310/StudentManagementProject) |
-
+| **[Event Registration Platform](https://github.com/Aadi2310/event-registration-platform)** | Full-stack platform for event publishing, attendee and team registration, waitlists, QR tickets, check-in, and organiser reporting. | `Java` `Spring Boot` `React` `MySQL` `Redis` | [🔗 View Code](https://github.com/Aadi2310/event-registration-platform) |
 ---
 
 ## 📊 GitHub & LeetCode Stats
