@@ -44,7 +44,7 @@
 
 | Project | Description | Tech Stack | Repository |
 | :--- | :--- | :--- | :---: |
-| **[NIDS — ML-Based Network Intrusion Detection](https://github.com/Ishaan2504/ML-Based-NIDS)** | Machine-learning-based network intrusion detection project. | `Machine Learning` `Python` | [🔗 View Code](https://github.com/Ishaan2504/ML-Based-NIDS) |
+| **[NIDS — ML-Based Network Intrusion Detection](https://github.com/Ishaan2504/ML-Based-NIDS)** | Offline NSL-KDD flow analysis with a pretrained XGBoost classifier and interactive dashboard. | `Python` `FastAPI` `React` `XGBoost` | [🔗 View Code](https://github.com/Ishaan2504/ML-Based-NIDS) |
 | **[TeamApex GraphHacks](https://github.com/Aadi2310/TeamApex_GraphHacks)** | GraphMind OS dashboard and graph visualization platform with cloud deployment workflows. | `TypeScript` `React` `Node.js` `AWS` | [🔗 View Code](https://github.com/Aadi2310/TeamApex_GraphHacks) |
 | **[Event Registration Platform](https://github.com/Aadi2310/event-registration-platform)** | Full-stack platform for event publishing, attendee and team registration, waitlists, QR tickets, check-in, and organiser reporting. | `Java` `Spring Boot` `React` `MySQL` `Redis` | [🔗 View Code](https://github.com/Aadi2310/event-registration-platform) |
 ---
